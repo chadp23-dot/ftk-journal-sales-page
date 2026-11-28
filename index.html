@@ -142,14 +142,25 @@
         font-size:clamp(28px, 8vw, 44px);
         line-height:1.18; text-transform:uppercase;
         margin:38px auto 6px; max-width:560px;
-        text-shadow:6px 10px 22px rgba(0,0,0,.55), 0 14px 34px rgba(255,210,26,.14);
+        color:#ffffff;
+        -webkit-text-fill-color:#ffffff;
+        background:none;
+        -webkit-background-clip:initial;
+        background-clip:initial;
+        text-shadow:none;
       }
       /* Extra breathing room above What's Inside so it sits lower */
       #inside{ padding-top:104px; }
-      .hookline .y{ color:var(--yellow); }
+      .hookline .y{
+        color:var(--yellow);
+        -webkit-text-fill-color:var(--yellow);
+        background:none;
+        -webkit-background-clip:initial;
+        background-clip:initial;
+      }
       .scrollcue{
         display:inline-flex; flex-direction:column; align-items:center; gap:2px;
-        margin-top:20px; padding:10px 16px;
+        margin-top:72px; padding:10px 16px;
         color:var(--yellow); font-weight:800; font-size:14px;
         letter-spacing:.2em; text-transform:uppercase; text-decoration:none;
         min-height:44px;
